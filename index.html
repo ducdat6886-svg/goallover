@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GoalLover - World Cup 2026 と世界のサッカーを最速でお届けするニュースメディア">
+  <title>GoalLover | 世界のゴールを、もっと速く。</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://images.pexels.com">
+  <link rel="preconnect" href="https://i.pravatar.cc">
+  <link rel="preconnect" href="https://flagcdn.com">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- ============================================
+       ヘッダー
+       ============================================ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="GoalLover">
+        <span class="dot" aria-hidden="true"></span>
+        GoalLover
+        <!-- ポートフォリオ作品であることを明示するバッジ -->
+        <span class="demo-badge" aria-label="ポートフォリオ作品">DEMO</span>
+      </a>
+
+      <nav class="primary-nav" data-primary-nav aria-label="primary">
+        <a href="#worldcup" class="pill" data-i18n="nav.worldcup">World Cup 2026</a>
+        <a href="#leagues" data-i18n="nav.leagues">主要リーグ</a>
+        <a href="#matches" data-i18n="nav.schedule">日程・順位</a>
+        <a href="#highlights" data-i18n="nav.highlights">Highlights</a>
+        <a href="#about" data-i18n="nav.about">編集部</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-i18n-attr="aria-label:header.search" aria-label="検索">🔍</button>
+
+        <!-- 言語切替（JP / VI / EN） -->
+        <div class="lang-switch" role="group" aria-label="Language" data-lang-switch>
+          <button type="button" data-lang="ja" class="is-active">JA</button>
+          <button type="button" data-lang="vi">VI</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" data-i18n-attr="aria-label:header.menu" aria-label="メニュー">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- データ読込失敗時のフォールバック -->
+  <div class="container" hidden data-load-error style="padding-top:16px;">
+    <p style="color:var(--danger);font-size:14px;" data-i18n="loadError">
+      ※ 記事データの読み込みに失敗しました。file:// で開いている場合は python3 -m http.server で起動してください。
+    </p>
+  </div>
+
+  <!-- ============================================
+       ヒーロー
+       ============================================ -->
+  <section class="hero" id="worldcup">
+    <div class="container hero-grid">
+      <a class="hero-main" href="#" data-hero-main aria-label="hero"></a>
+      <div class="hero-side" data-hero-side></div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       カウントダウン（ワールドカップ 2026 開幕戦まで）
+       ============================================ -->
+  <section class="countdown" aria-live="polite">
+    <div class="container countdown-inner">
+      <div class="countdown-head">
+        <span class="chip gold" data-i18n="countdown.eyebrow">World Cup 2026</span>
+        <h2 data-i18n="countdown.title">開幕まで</h2>
+        <p class="countdown-sub" data-i18n="countdown.subtitle">2026 年 6 月 11 日 メキシコシティ・エスタディオ・アステカでキックオフ</p>
+      </div>
+      <div class="countdown-grid" data-countdown>
+        <div class="countdown-box">
+          <span class="num" data-cd-days>--</span>
+          <span class="label" data-i18n="countdown.days">日</span>
+        </div>
+        <div class="countdown-sep" aria-hidden="true">:</div>
+        <div class="countdown-box">
+          <span class="num" data-cd-hours>--</span>
+          <span class="label" data-i18n="countdown.hours">時間</span>
+        </div>
+        <div class="countdown-sep" aria-hidden="true">:</div>
+        <div class="countdown-box">
+          <span class="num" data-cd-minutes>--</span>
+          <span class="label" data-i18n="countdown.minutes">分</span>
+        </div>
+        <div class="countdown-sep" aria-hidden="true">:</div>
+        <div class="countdown-box">
+          <span class="num" data-cd-seconds>--</span>
+          <span class="label" data-i18n="countdown.seconds">秒</span>
+        </div>
+      </div>
+      <p class="countdown-kicked" data-countdown-kicked hidden data-i18n="countdown.kickoff">キックオフ！</p>
+    </div>
+  </section>
+
+  <!-- ============================================
+       試合結果・日程
+       ============================================ -->
+  <section class="matches" id="matches">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-i18n="matches.title">試合結果・日程</h2>
+        <p class="matches-sub" data-i18n="matches.subtitle">直近の結果と注目の今後の試合をチェック</p>
+      </div>
+
+      <div class="matches-tabs" role="tablist" data-matches-tabs>
+        <button type="button" role="tab" class="is-active" data-matches-tab="results" aria-selected="true" data-i18n="matches.tab.results">結果</button>
+        <button type="button" role="tab" data-matches-tab="fixtures" aria-selected="false" data-i18n="matches.tab.fixtures">予定</button>
+        <button type="button" role="tab" data-matches-tab="worldcup" aria-selected="false" data-i18n="matches.tab.worldcup">World Cup 2026</button>
+      </div>
+
+      <div class="matches-list" data-matches-list role="tabpanel"></div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       コンテンツ（最新ニュース + サイドバー）
+       ============================================ -->
+  <main class="container content-grid" id="leagues">
+    <section>
+      <div class="section-title">
+        <h2 data-i18n="section.latest">最新ニュース</h2>
+        <a class="more" href="#" data-i18n="section.viewAll">すべて見る →</a>
+      </div>
+      <div class="latest-grid" data-latest></div>
+    </section>
+
+    <aside class="sidebar">
+      <div class="widget">
+        <h3 data-i18n="section.popular">人気記事</h3>
+        <ol class="popular-list" data-popular></ol>
+      </div>
+      <div class="widget">
+        <h3 data-i18n="section.authors">編集部・ライター</h3>
+        <div class="author-list" data-authors></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ============================================
+       ハイライト動画（常時更新型）
+       ============================================ -->
+  <section class="highlights" id="highlights">
+    <div class="container">
+      <div class="section-title highlights-title">
+        <h2 data-i18n="section.highlights">Highlights</h2>
+        <span class="live-pill" aria-hidden="true">
+          <span class="live-dot"></span>
+          <span data-i18n="highlights.liveUpdate">随時更新中</span>
+        </span>
+        <a class="more" href="#" data-i18n="highlights.viewAll">すべての動画を見る →</a>
+      </div>
+
+      <div class="highlights-layout">
+        <!-- メインプレーヤー -->
+        <div class="highlights-main">
+          <div class="player-frame" data-highlight-frame></div>
+          <h3 class="highlight-caption" data-highlight-caption></h3>
+          <div class="highlight-meta">
+            <span class="meta-match" data-highlight-match></span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span class="meta-time" data-highlight-time></span>
+          </div>
+        </div>
+
+        <!-- サイドリスト：クリックで主動画が切り替わる -->
+        <ul class="highlights-list" data-highlights-list role="listbox" aria-label="Highlights"></ul>
+      </div>
+
+      <div class="highlights-footer">
+        <span data-i18n="highlights.lastUpdated">最終更新</span>:
+        <span data-highlights-updated>--</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       この作品について（ポートフォリオ用セクション）
+       ============================================ -->
+  <section class="portfolio-about" id="portfolio-about" aria-labelledby="portfolio-about-title">
+    <div class="container">
+      <div class="portfolio-about-card">
+        <span class="chip gold">PORTFOLIO</span>
+        <h2 id="portfolio-about-title">この作品について</h2>
+        <p class="portfolio-about-lead">
+          本サイトは Web 制作のポートフォリオとして制作したサンプル作品です。
+          実在のメディアではなく、デザイン・実装の技術デモを目的としています。
+        </p>
+
+        <div class="portfolio-about-grid">
+          <div class="portfolio-about-block">
+            <h3>制作者</h3>
+            <p class="portfolio-about-name">あさひ くん</p>
+            <p class="portfolio-about-role">Web 制作 / フロントエンド</p>
+          </div>
+
+          <div class="portfolio-about-block">
+            <h3>使用技術</h3>
+            <ul class="portfolio-tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Vanilla JavaScript</li>
+              <li>レスポンシブ対応</li>
+              <li>多言語対応 (JA/VI/EN)</li>
+            </ul>
+          </div>
+
+          <div class="portfolio-about-block">
+            <h3>主な機能</h3>
+            <ul class="portfolio-features">
+              <li>ヒーロー＋サイドカードのレイアウト</li>
+              <li>ワールドカップ開幕までのカウントダウン</li>
+              <li>試合結果・予定タブ切り替え</li>
+              <li>記事モーダル表示</li>
+              <li>チャットボット UI</li>
+            </ul>
+          </div>
+
+          <div class="portfolio-about-block">
+            <h3>お問い合わせ</h3>
+            <p class="portfolio-about-contact">
+              ホームページ・ランディングページの制作をご相談ください。
+            </p>
+            <a class="portfolio-contact-btn" href="mailto:ducdat6886@gmail.com?subject=Web制作のご相談">
+              メールで相談する
+            </a>
+            <p class="portfolio-about-meta">
+              <span>📧 ducdat6886@gmail.com</span><br>
+              <span>📱 080-5091-5123</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       フッター
+       ============================================ -->
+  <footer class="site-footer" id="about">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 data-i18n="footer.brand">GoalLover</h4>
+          <p data-i18n="footer.tagline" data-i18n-multiline>世界のゴールを、もっと速く。<br>World Cup 2026 と欧州 5 大リーグを中心に、データと現場の両面から伝えるサッカーメディアです。</p>
+          <div class="social-row" aria-label="SNS">
+            <a href="#" aria-label="Facebook">Ⓕ</a>
+            <a href="#" aria-label="YouTube">▶</a>
+            <a href="#" aria-label="X / Twitter">𝕏</a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.categories">カテゴリ</h4>
+          <ul>
+            <li><a href="#">World Cup 2026</a></li>
+            <li><a href="#">Champions League</a></li>
+            <li><a href="#">Premier League</a></li>
+            <li><a href="#">LaLiga / Serie A / Bundesliga / Ligue 1</a></li>
+            <li><a href="#">Highlights</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>制作者情報</h4>
+          <ul>
+            <li>制作者: あさひ くん</li>
+            <li>Web 制作 / フロントエンド</li>
+            <li><a href="mailto:ducdat6886@gmail.com">ducdat6886@gmail.com</a></li>
+            <li>Tel: 080-5091-5123</li>
+            <li>愛知県一宮市（オンライン対応可）</li>
+            <li><a href="#portfolio-about">この作品について →</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright" data-i18n="footer.copyright">© 2026 GoalLover. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       記事モーダル
+       ============================================ -->
+  <div class="article-modal" data-article-modal role="dialog" aria-modal="true" aria-labelledby="article-modal-title" hidden>
+    <article class="article-modal-card">
+      <button type="button" class="article-modal-close" data-article-modal-close data-i18n-attr="aria-label:modal.close" aria-label="閉じる">✕</button>
+      <img class="cover" data-article-modal-image alt="">
+      <div class="body">
+        <span class="chip" data-article-modal-category></span>
+        <h2 id="article-modal-title" data-article-modal-title></h2>
+        <div class="meta" data-article-modal-meta></div>
+        <div class="content" data-article-modal-content></div>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============================================
+       チャットボット
+       ============================================ -->
+  <button class="chat-fab" type="button" data-chat-fab aria-label="chat">💬</button>
+
+  <div class="chat-window" data-chat-window role="dialog" aria-label="chat">
+    <div class="chat-header">
+      <div class="title" data-i18n="chat.title">GoalLover Guide</div>
+      <button type="button" class="icon-btn" data-chat-close aria-label="close">✕</button>
+    </div>
+    <div class="chat-body" data-chat-body></div>
+    <div class="chat-suggest" data-chat-suggest>
+      <button type="button" data-i18n="chat.suggest1">World Cup 2026 は？</button>
+      <button type="button" data-i18n="chat.suggest2">最新ハイライトを見たい</button>
+      <button type="button" data-i18n="chat.suggest3">移籍ニュース</button>
+    </div>
+    <form class="chat-input" data-chat-form>
+      <input type="text" data-chat-input data-i18n-attr="placeholder:chat.placeholder" placeholder="メッセージを入力..." aria-label="message">
+      <button type="submit" data-i18n="chat.send">送信</button>
+    </form>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

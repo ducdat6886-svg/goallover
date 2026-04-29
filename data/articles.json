@@ -1,0 +1,886 @@
+{
+  "ui": {
+    "ja": {
+      "tagline": "世界のゴールを、もっと速く。",
+      "nav.worldcup": "World Cup 2026",
+      "nav.leagues": "主要リーグ",
+      "nav.schedule": "日程・順位",
+      "nav.highlights": "Highlights",
+      "nav.about": "編集部",
+      "header.search": "検索",
+      "header.menu": "メニュー",
+      "section.latest": "最新ニュース",
+      "section.viewAll": "すべて見る →",
+      "section.popular": "人気記事",
+      "section.authors": "編集部・ライター",
+      "section.highlights": "Highlights",
+      "section.videoList": "動画一覧 →",
+      "footer.brand": "GoalLover",
+      "footer.tagline": "世界のゴールを、もっと速く。\nWorld Cup 2026 と欧州 5 大リーグを中心に、データと現場の両面から伝えるサッカーメディアです。",
+      "footer.categories": "カテゴリ",
+      "footer.about": "運営情報",
+      "footer.company": "株式会社 GoalLover",
+      "footer.address": "東京都渋谷区サッカー町 1-1",
+      "footer.copyright": "© 2026 GoalLover. All rights reserved.",
+      "modal.close": "閉じる",
+      "chat.title": "GoalLover Guide",
+      "chat.greeting": "こんにちは！GoalLover のサイト内ガイドです。気になる試合やコンテンツについて聞いてみてください ⚽",
+      "chat.placeholder": "メッセージを入力...",
+      "chat.send": "送信",
+      "chat.suggest1": "World Cup 2026 は？",
+      "chat.suggest2": "最新ハイライトを見たい",
+      "chat.suggest3": "移籍ニュース",
+      "chat.byline": "編集部",
+      "by": "by ",
+      "loadError": "※ 記事データの読み込みに失敗しました。file:// で開いている場合は python3 -m http.server で起動してください。",
+      "countdown.eyebrow": "World Cup 2026",
+      "countdown.title": "開幕まで",
+      "countdown.subtitle": "2026 年 6 月 11 日 メキシコシティ・エスタディオ・アステカでキックオフ",
+      "countdown.days": "日",
+      "countdown.hours": "時間",
+      "countdown.minutes": "分",
+      "countdown.seconds": "秒",
+      "countdown.kickoff": "キックオフ！ワールドカップ 2026 開幕",
+      "matches.title": "試合結果・日程",
+      "matches.subtitle": "直近の結果と注目の今後の試合をチェック",
+      "matches.tab.results": "結果",
+      "matches.tab.fixtures": "予定",
+      "matches.tab.worldcup": "World Cup 2026",
+      "matches.status.ft": "終了",
+      "matches.status.live": "Live",
+      "matches.status.scheduled": "予定",
+      "matches.vs": "vs",
+      "matches.empty": "表示する試合はありません。",
+      "highlights.liveUpdate": "随時更新中",
+      "highlights.new": "NEW",
+      "highlights.live": "LIVE",
+      "highlights.lastUpdated": "最終更新",
+      "highlights.justNow": "たった今",
+      "highlights.minAgo": "分前",
+      "highlights.hourAgo": "時間前",
+      "highlights.dayAgo": "日前",
+      "highlights.viewAll": "すべての動画を見る →"
+    },
+    "vi": {
+      "tagline": "Bàn thắng thế giới, nhanh hơn nữa.",
+      "nav.worldcup": "World Cup 2026",
+      "nav.leagues": "Các giải lớn",
+      "nav.schedule": "Lịch & BXH",
+      "nav.highlights": "Highlights",
+      "nav.about": "Tòa soạn",
+      "header.search": "Tìm kiếm",
+      "header.menu": "Menu",
+      "section.latest": "Tin mới nhất",
+      "section.viewAll": "Xem tất cả →",
+      "section.popular": "Bài đọc nhiều",
+      "section.authors": "Đội ngũ biên tập",
+      "section.highlights": "Highlights",
+      "section.videoList": "Danh sách video →",
+      "footer.brand": "GoalLover",
+      "footer.tagline": "Bàn thắng thế giới, nhanh hơn nữa.\nTập trung vào World Cup 2026 và 5 giải vô địch hàng đầu châu Âu, kết hợp dữ liệu và hiện trường.",
+      "footer.categories": "Chuyên mục",
+      "footer.about": "Thông tin",
+      "footer.company": "Công ty GoalLover",
+      "footer.address": "1-1 Soccer-cho, Shibuya, Tokyo",
+      "footer.copyright": "© 2026 GoalLover. Bảo lưu mọi quyền.",
+      "modal.close": "Đóng",
+      "chat.title": "GoalLover Guide",
+      "chat.greeting": "Xin chào! Tôi là trợ lý của GoalLover. Hãy hỏi về trận đấu hoặc nội dung bạn quan tâm ⚽",
+      "chat.placeholder": "Nhập tin nhắn...",
+      "chat.send": "Gửi",
+      "chat.suggest1": "World Cup 2026?",
+      "chat.suggest2": "Xem highlight mới nhất",
+      "chat.suggest3": "Tin chuyển nhượng",
+      "chat.byline": "Tòa soạn",
+      "by": "bởi ",
+      "loadError": "※ Không thể tải dữ liệu bài viết. Nếu mở bằng file://, hãy chạy python3 -m http.server.",
+      "countdown.eyebrow": "World Cup 2026",
+      "countdown.title": "Đếm ngược tới giờ khai mạc",
+      "countdown.subtitle": "Khai mạc ngày 11/6/2026 tại Estadio Azteca, Mexico City",
+      "countdown.days": "Ngày",
+      "countdown.hours": "Giờ",
+      "countdown.minutes": "Phút",
+      "countdown.seconds": "Giây",
+      "countdown.kickoff": "Đã khai mạc! World Cup 2026 chính thức bắt đầu",
+      "matches.title": "Kết quả & Lịch thi đấu",
+      "matches.subtitle": "Theo dõi kết quả mới nhất và các trận sắp tới",
+      "matches.tab.results": "Kết quả",
+      "matches.tab.fixtures": "Sắp tới",
+      "matches.tab.worldcup": "World Cup 2026",
+      "matches.status.ft": "FT",
+      "matches.status.live": "Live",
+      "matches.status.scheduled": "Sắp diễn ra",
+      "matches.vs": "vs",
+      "matches.empty": "Không có trận đấu nào để hiển thị.",
+      "highlights.liveUpdate": "Cập nhật liên tục",
+      "highlights.new": "MỚI",
+      "highlights.live": "LIVE",
+      "highlights.lastUpdated": "Cập nhật lần cuối",
+      "highlights.justNow": "Vừa xong",
+      "highlights.minAgo": "phút trước",
+      "highlights.hourAgo": "giờ trước",
+      "highlights.dayAgo": "ngày trước",
+      "highlights.viewAll": "Xem tất cả video →"
+    },
+    "en": {
+      "tagline": "Goals from around the world, faster.",
+      "nav.worldcup": "World Cup 2026",
+      "nav.leagues": "Major Leagues",
+      "nav.schedule": "Fixtures & Table",
+      "nav.highlights": "Highlights",
+      "nav.about": "Editorial",
+      "header.search": "Search",
+      "header.menu": "Menu",
+      "section.latest": "Latest News",
+      "section.viewAll": "View all →",
+      "section.popular": "Popular",
+      "section.authors": "Editors & Writers",
+      "section.highlights": "Highlights",
+      "section.videoList": "All videos →",
+      "footer.brand": "GoalLover",
+      "footer.tagline": "Goals from around the world, faster.\nA football media outlet covering World Cup 2026 and Europe's top five leagues, blending data and on-the-ground reporting.",
+      "footer.categories": "Categories",
+      "footer.about": "About",
+      "footer.company": "GoalLover Inc.",
+      "footer.address": "1-1 Soccer-cho, Shibuya, Tokyo, Japan",
+      "footer.copyright": "© 2026 GoalLover. All rights reserved.",
+      "modal.close": "Close",
+      "chat.title": "GoalLover Guide",
+      "chat.greeting": "Hi! I'm GoalLover's site guide. Ask me anything about matches or articles ⚽",
+      "chat.placeholder": "Type a message...",
+      "chat.send": "Send",
+      "chat.suggest1": "About World Cup 2026?",
+      "chat.suggest2": "Show latest highlights",
+      "chat.suggest3": "Transfer news",
+      "chat.byline": "Editorial",
+      "by": "by ",
+      "loadError": "Could not load article data. If you opened the file via file://, please run python3 -m http.server.",
+      "countdown.eyebrow": "World Cup 2026",
+      "countdown.title": "Countdown to kickoff",
+      "countdown.subtitle": "Opening match: June 11, 2026 at Estadio Azteca, Mexico City",
+      "countdown.days": "Days",
+      "countdown.hours": "Hours",
+      "countdown.minutes": "Minutes",
+      "countdown.seconds": "Seconds",
+      "countdown.kickoff": "Kicked off! World Cup 2026 has begun",
+      "matches.title": "Results & Fixtures",
+      "matches.subtitle": "Latest scores and upcoming matches at a glance",
+      "matches.tab.results": "Results",
+      "matches.tab.fixtures": "Fixtures",
+      "matches.tab.worldcup": "World Cup 2026",
+      "matches.status.ft": "FT",
+      "matches.status.live": "Live",
+      "matches.status.scheduled": "Upcoming",
+      "matches.vs": "vs",
+      "matches.empty": "No matches to display.",
+      "highlights.liveUpdate": "Updating live",
+      "highlights.new": "NEW",
+      "highlights.live": "LIVE",
+      "highlights.lastUpdated": "Last updated",
+      "highlights.justNow": "Just now",
+      "highlights.minAgo": "min ago",
+      "highlights.hourAgo": "h ago",
+      "highlights.dayAgo": "d ago",
+      "highlights.viewAll": "View all videos →"
+    }
+  },
+
+  "matches": {
+    "results": [
+      {
+        "id": "r-elclasico",
+        "kickoff": "2026-04-21T22:00:00+02:00",
+        "status": "ft",
+        "league": { "ja": "LaLiga 第33節", "vi": "LaLiga vòng 33", "en": "LaLiga Matchday 33" },
+        "venue": { "ja": "サンティアゴ・ベルナベウ", "vi": "Santiago Bernabeu", "en": "Santiago Bernabeu" },
+        "home": { "name": { "ja": "レアル・マドリード", "vi": "Real Madrid", "en": "Real Madrid" }, "score": 1 },
+        "away": { "name": { "ja": "バルセロナ", "vi": "Barcelona", "en": "Barcelona" }, "score": 2 },
+        "articleId": "laliga-elclasico"
+      },
+      {
+        "id": "r-milanderby",
+        "kickoff": "2026-04-21T20:45:00+02:00",
+        "status": "ft",
+        "league": { "ja": "Serie A 第33節", "vi": "Serie A vòng 33", "en": "Serie A Matchday 33" },
+        "venue": { "ja": "サン・シーロ", "vi": "San Siro", "en": "San Siro" },
+        "home": { "name": { "ja": "インテル", "vi": "Inter Milan", "en": "Inter Milan" }, "score": 1 },
+        "away": { "name": { "ja": "ACミラン", "vi": "AC Milan", "en": "AC Milan" }, "score": 0 },
+        "articleId": "seriea-derby"
+      },
+      {
+        "id": "r-bayern",
+        "kickoff": "2026-04-21T18:30:00+02:00",
+        "status": "ft",
+        "league": { "ja": "Bundesliga 第32節", "vi": "Bundesliga vòng 32", "en": "Bundesliga Matchday 32" },
+        "venue": { "ja": "アリアンツ・アレナ", "vi": "Allianz Arena", "en": "Allianz Arena" },
+        "home": { "name": { "ja": "バイエルン・ミュンヘン", "vi": "Bayern Munich", "en": "Bayern Munich" }, "score": 3 },
+        "away": { "name": { "ja": "シュトゥットガルト", "vi": "Stuttgart", "en": "Stuttgart" }, "score": 1 },
+        "articleId": "bundesliga-bayern"
+      },
+      {
+        "id": "r-psg",
+        "kickoff": "2026-04-21T17:00:00+02:00",
+        "status": "ft",
+        "league": { "ja": "Ligue 1 第31節", "vi": "Ligue 1 vòng 31", "en": "Ligue 1 Matchday 31" },
+        "venue": { "ja": "パルク・デ・プランス", "vi": "Parc des Princes", "en": "Parc des Princes" },
+        "home": { "name": { "ja": "PSG", "vi": "PSG", "en": "PSG" }, "score": 4 },
+        "away": { "name": { "ja": "リール", "vi": "Lille", "en": "Lille" }, "score": 1 },
+        "articleId": "ligue1-psg"
+      },
+      {
+        "id": "r-japan",
+        "kickoff": "2026-04-22T20:30:00+09:00",
+        "status": "ft",
+        "league": { "ja": "アジア最終予選 最終節", "vi": "Vòng loại châu Á - Lượt cuối", "en": "Asian Final Qualifying - Final Round" },
+        "venue": { "ja": "埼玉スタジアム 2002", "vi": "Saitama Stadium 2002", "en": "Saitama Stadium 2002" },
+        "home": { "iso": "jp", "name": { "ja": "日本", "vi": "Nhật Bản", "en": "Japan" }, "score": 2 },
+        "away": { "iso": "au", "name": { "ja": "オーストラリア", "vi": "Úc", "en": "Australia" }, "score": 0 },
+        "articleId": "wc2026-japan"
+      }
+    ],
+    "fixtures": [
+      {
+        "id": "f-ucl-real-bayern",
+        "kickoff": "2026-05-05T21:00:00+02:00",
+        "status": "scheduled",
+        "league": { "ja": "UEFA CL 準決勝 1st leg", "vi": "Bán kết UCL lượt đi", "en": "UEFA CL Semifinal - 1st Leg" },
+        "venue": { "ja": "サンティアゴ・ベルナベウ", "vi": "Santiago Bernabeu", "en": "Santiago Bernabeu" },
+        "home": { "name": { "ja": "レアル・マドリード", "vi": "Real Madrid", "en": "Real Madrid" } },
+        "away": { "name": { "ja": "バイエルン・ミュンヘン", "vi": "Bayern Munich", "en": "Bayern Munich" } },
+        "articleId": "ucl-semifinal"
+      },
+      {
+        "id": "f-ucl-city-psg",
+        "kickoff": "2026-05-06T21:00:00+01:00",
+        "status": "scheduled",
+        "league": { "ja": "UEFA CL 準決勝 1st leg", "vi": "Bán kết UCL lượt đi", "en": "UEFA CL Semifinal - 1st Leg" },
+        "venue": { "ja": "エティハド・スタジアム", "vi": "Etihad Stadium", "en": "Etihad Stadium" },
+        "home": { "name": { "ja": "マンチェスター・シティ", "vi": "Man City", "en": "Manchester City" } },
+        "away": { "name": { "ja": "PSG", "vi": "PSG", "en": "PSG" } },
+        "articleId": "ucl-semifinal"
+      },
+      {
+        "id": "f-pl-final",
+        "kickoff": "2026-05-23T17:30:00+01:00",
+        "status": "scheduled",
+        "league": { "ja": "Premier League 最終節", "vi": "Vòng cuối Premier League", "en": "Premier League Final Day" },
+        "venue": { "ja": "アンフィールド", "vi": "Anfield", "en": "Anfield" },
+        "home": { "name": { "ja": "リバプール", "vi": "Liverpool", "en": "Liverpool" } },
+        "away": { "name": { "ja": "アーセナル", "vi": "Arsenal", "en": "Arsenal" } },
+        "articleId": "premier-title"
+      }
+    ],
+    "worldcup": [
+      {
+        "id": "wc-opener",
+        "kickoff": "2026-06-11T11:00:00-06:00",
+        "status": "scheduled",
+        "league": { "ja": "WC2026 グループA 開幕戦", "vi": "WC2026 Bảng A - Khai mạc", "en": "WC2026 Group A - Opener" },
+        "venue": { "ja": "エスタディオ・アステカ（メキシコシティ）", "vi": "Estadio Azteca (Mexico City)", "en": "Estadio Azteca (Mexico City)" },
+        "home": { "iso": "mx", "name": { "ja": "メキシコ", "vi": "Mexico", "en": "Mexico" } },
+        "away": { "iso": "sa", "name": { "ja": "サウジアラビア", "vi": "Ả Rập Xê Út", "en": "Saudi Arabia" } },
+        "articleId": "wc2026-opening"
+      },
+      {
+        "id": "wc-usa-isl",
+        "kickoff": "2026-06-12T18:00:00-07:00",
+        "status": "scheduled",
+        "league": { "ja": "WC2026 グループD 第1節", "vi": "WC2026 Bảng D - Lượt 1", "en": "WC2026 Group D - MD1" },
+        "venue": { "ja": "SoFi スタジアム（ロサンゼルス）", "vi": "SoFi Stadium (Los Angeles)", "en": "SoFi Stadium (Los Angeles)" },
+        "home": { "iso": "us", "name": { "ja": "アメリカ", "vi": "Mỹ", "en": "USA" } },
+        "away": { "iso": "is", "name": { "ja": "アイスランド", "vi": "Iceland", "en": "Iceland" } },
+        "articleId": "wc2026-opening"
+      },
+      {
+        "id": "wc-can-bel",
+        "kickoff": "2026-06-12T19:00:00-04:00",
+        "status": "scheduled",
+        "league": { "ja": "WC2026 グループB 第1節", "vi": "WC2026 Bảng B - Lượt 1", "en": "WC2026 Group B - MD1" },
+        "venue": { "ja": "BMO フィールド（トロント）", "vi": "BMO Field (Toronto)", "en": "BMO Field (Toronto)" },
+        "home": { "iso": "ca", "name": { "ja": "カナダ", "vi": "Canada", "en": "Canada" } },
+        "away": { "iso": "be", "name": { "ja": "ベルギー", "vi": "Bỉ", "en": "Belgium" } },
+        "articleId": "wc2026-opening"
+      },
+      {
+        "id": "wc-bra-cmr",
+        "kickoff": "2026-06-13T16:00:00-04:00",
+        "status": "scheduled",
+        "league": { "ja": "WC2026 グループF 第1節", "vi": "WC2026 Bảng F - Lượt 1", "en": "WC2026 Group F - MD1" },
+        "venue": { "ja": "メットライフ・スタジアム", "vi": "MetLife Stadium", "en": "MetLife Stadium" },
+        "home": { "iso": "br", "name": { "ja": "ブラジル", "vi": "Brazil", "en": "Brazil" } },
+        "away": { "iso": "cm", "name": { "ja": "カメルーン", "vi": "Cameroon", "en": "Cameroon" } },
+        "articleId": "wc2026-opening"
+      },
+      {
+        "id": "wc-jpn-sen",
+        "kickoff": "2026-06-14T20:00:00-05:00",
+        "status": "scheduled",
+        "league": { "ja": "WC2026 グループH 第1節", "vi": "WC2026 Bảng H - Lượt 1", "en": "WC2026 Group H - MD1" },
+        "venue": { "ja": "AT&T スタジアム（ダラス）", "vi": "AT&T Stadium (Dallas)", "en": "AT&T Stadium (Dallas)" },
+        "home": { "iso": "jp", "name": { "ja": "日本", "vi": "Nhật Bản", "en": "Japan" } },
+        "away": { "iso": "sn", "name": { "ja": "セネガル", "vi": "Senegal", "en": "Senegal" } },
+        "articleId": "wc2026-japan"
+      },
+      {
+        "id": "wc-esp-arg",
+        "kickoff": "2026-06-16T20:00:00-04:00",
+        "status": "scheduled",
+        "league": { "ja": "WC2026 注目カード", "vi": "WC2026 Trận tâm điểm", "en": "WC2026 Marquee Match" },
+        "venue": { "ja": "メルセデス・ベンツ・スタジアム", "vi": "Mercedes-Benz Stadium", "en": "Mercedes-Benz Stadium" },
+        "home": { "iso": "es", "name": { "ja": "スペイン", "vi": "Tây Ban Nha", "en": "Spain" } },
+        "away": { "iso": "ar", "name": { "ja": "アルゼンチン", "vi": "Argentina", "en": "Argentina" } },
+        "articleId": "wc2026-opening"
+      },
+      {
+        "id": "wc-eng-fra",
+        "kickoff": "2026-06-17T17:00:00-04:00",
+        "status": "scheduled",
+        "league": { "ja": "WC2026 注目カード", "vi": "WC2026 Trận tâm điểm", "en": "WC2026 Marquee Match" },
+        "venue": { "ja": "アロージヘッド・スタジアム", "vi": "Arrowhead Stadium", "en": "Arrowhead Stadium" },
+        "home": { "iso": "gb-eng", "name": { "ja": "イングランド", "vi": "Anh", "en": "England" } },
+        "away": { "iso": "fr", "name": { "ja": "フランス", "vi": "Pháp", "en": "France" } },
+        "articleId": "wc2026-opening"
+      }
+    ]
+  },
+
+  "hero": {
+    "id": "wc2026-opening",
+    "image": "assets/img/hero-wc2026-groups.jpg",
+    "imageFallback": "https://images.pexels.com/photos/34922072/pexels-photo-34922072.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "publishedAt": "2026-04-23T09:00:00+09:00",
+    "i18n": {
+      "ja": {
+        "category": "World Cup 2026",
+        "title": "ワールドカップ 2026 決勝大会 ― 特別な祭典が、いま動き出す",
+        "excerpt": "アメリカ・カナダ・メキシコが連携し、過去最大規模となる 48 か国出場の祭典に向けたインフラ整備が大詰めを迎えている。",
+        "author": "山田 拓海",
+        "body": [
+          "FIFA は 2026 年 6 月 11 日に開幕する次回ワールドカップに向け、組織委員会の最終ロードマップを発表した。今大会は史上初の 3 か国共催であり、出場チーム数も従来の 32 から 48 に拡大する。試合数は計 104 となり、開催スタジアムは 16 都市に分散する。",
+          "アメリカ側では MetLife Stadium と SoFi Stadium がそれぞれ決勝・準決勝級の試合を担当する見込み。カナダのトロントとバンクーバー、メキシコのモンテレイ・グアダラハラ・メキシコシティも改修工事を完了済みで、ピッチ天然芝化の検証フェーズに入っている。",
+          "輸送・宿泊・観客動員に関しては、3 か国を跨ぐ移動を前提とした統合チケットシステムが導入される。アジアからのファン向けには成田・羽田・仁川を経由する公式パッケージツアーも準備されており、観戦動線の最適化が進む。",
+          "編集部は今後も特集ページで各都市の準備状況や注目選手の最新情報を随時お届けする。"
+        ]
+      },
+      "vi": {
+        "category": "World Cup 2026",
+        "title": "Vòng chung kết World Cup 2026 — Kỳ đại hội đặc biệt",
+        "excerpt": "Mỹ, Canada và Mexico phối hợp chặt chẽ chuẩn bị cho kỳ World Cup lớn nhất lịch sử với 48 đội tham dự.",
+        "author": "Yamada Takumi",
+        "body": [
+          "FIFA đã công bố lộ trình cuối cùng của ban tổ chức cho kỳ World Cup tiếp theo, khai mạc ngày 11/6/2026. Đây là lần đầu tiên giải đấu được tổ chức bởi 3 quốc gia, với số đội tăng từ 32 lên 48. Tổng cộng 104 trận sẽ diễn ra tại 16 thành phố.",
+          "Phía Mỹ, sân MetLife Stadium và SoFi Stadium sẽ đảm nhận các trận chung kết và bán kết. Toronto, Vancouver (Canada) cùng Monterrey, Guadalajara, Mexico City (Mexico) cũng đã hoàn tất nâng cấp và đang trong giai đoạn kiểm thử mặt cỏ tự nhiên.",
+          "Về vận chuyển, lưu trú và đón khách, một hệ thống vé tích hợp xuyên biên giới sẽ được áp dụng. Các tour chính thức cho cổ động viên châu Á đi qua Narita, Haneda, Incheon cũng đang được chuẩn bị nhằm tối ưu hành trình xem trận.",
+          "Tòa soạn sẽ tiếp tục cập nhật chi tiết tình hình chuẩn bị từng thành phố và các cầu thủ đáng chú ý trong các bài đặc biệt."
+        ]
+      },
+      "en": {
+        "category": "World Cup 2026",
+        "title": "World Cup 2026 Finals — A Tournament Like No Other",
+        "excerpt": "The United States, Canada, and Mexico are coordinating infrastructure for the largest-ever 48-team tournament.",
+        "author": "Takumi Yamada",
+        "body": [
+          "FIFA has unveiled its final organizational roadmap for the next World Cup, kicking off on June 11, 2026. It will be the first edition co-hosted by three nations and the first to feature 48 teams (up from 32), with 104 matches across 16 host cities.",
+          "On the U.S. side, MetLife Stadium and SoFi Stadium are expected to handle final and semifinal matches. Toronto and Vancouver in Canada, plus Monterrey, Guadalajara and Mexico City, have completed renovations and are now testing natural turf installations.",
+          "An integrated cross-border ticketing system will support transport, accommodation, and crowd movement. Official packages routed via Narita, Haneda, and Incheon are also being prepared for fans traveling from Asia.",
+          "Our editorial team will continue to publish in-depth coverage of host-city readiness and players to watch."
+        ]
+      }
+    }
+  },
+
+  "subFeatured": [
+    {
+      "id": "wc2026-japan",
+      "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-22T20:30:00+09:00",
+      "i18n": {
+        "ja": {
+          "category": "日本代表",
+          "title": "日本代表、World Cup 2026 アジア最終予選を首位通過",
+          "author": "佐藤 玲奈",
+          "body": [
+            "日本代表は 22 日、アジア最終予選最終節を 2-0 で勝利し、グループ B 首位での本大会出場を決めた。中盤の組み立てから縦への速さが際立ち、欧州組と国内組の融合がはっきりと結果に表れた一戦となった。",
+            "森保監督は試合後の会見で「個の質と組織が高い次元で噛み合った」と総括。今後は 6 月の親善試合 2 試合を経て、本大会へ向けた最終調整に入る。",
+            "本紙データチームの分析では、xG（期待ゴール）2.4 に対し被 xG が 0.3 と圧倒的な内容だった点も特筆される。"
+          ]
+        },
+        "vi": {
+          "category": "ĐT Nhật Bản",
+          "title": "Nhật Bản dẫn đầu vòng loại châu Á World Cup 2026",
+          "author": "Sato Reina",
+          "body": [
+            "Ngày 22, Nhật Bản thắng 2-0 ở lượt cuối vòng loại châu Á và giành vé dự VCK với vị trí dẫn đầu bảng B. Lối chơi chuyển trạng thái nhanh và sự kết hợp hài hòa giữa cầu thủ nội và cầu thủ tại châu Âu được thể hiện rõ.",
+            "HLV Moriyasu nhận xét: 'Chất lượng cá nhân và tổ chức đã ăn khớp ở đẳng cấp cao'. Đội sẽ có 2 trận giao hữu vào tháng 6 trước khi bước vào điều chỉnh cuối cùng.",
+            "Phân tích của bộ phận dữ liệu cho thấy xG 2.4 so với xG đối phương chỉ 0.3 — một thế trận áp đảo."
+          ]
+        },
+        "en": {
+          "category": "Japan NT",
+          "title": "Japan Tops Asian Qualifying for World Cup 2026",
+          "author": "Reina Sato",
+          "body": [
+            "Japan defeated their final-round opponent 2-0 on the 22nd, securing the top spot in Group B and a place at the World Cup. Quick vertical transitions and the cohesion between Europe-based and domestic players were evident.",
+            "Coach Moriyasu said: 'Individual quality and team structure clicked at a very high level.' Two June friendlies will precede final adjustments before the tournament.",
+            "Our data team noted a dominant 2.4 xG to 0.3 xG against — a clear statistical edge."
+          ]
+        }
+      }
+    },
+    {
+      "id": "ucl-semifinal",
+      "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-22T18:00:00+09:00",
+      "i18n": {
+        "ja": {
+          "category": "Champions League",
+          "title": "CL 準決勝、レアル vs バイエルンの注目カードが決定",
+          "author": "山田 拓海",
+          "body": [
+            "UEFA Champions League の準決勝組み合わせ抽選が行われ、レアル・マドリード対バイエルン・ミュンヘンというビッグマッチが実現した。両クラブは欧州杯で過去 12 度対戦しており、いずれも記憶に残る激闘を演じてきた。",
+            "もう一方の山ではマンチェスター・シティと PSG が激突。優勝候補が揃った今季のラスト 4 はチケットが即完売となり、欧州サッカー界の関心が一気に高まっている。"
+          ]
+        },
+        "vi": {
+          "category": "Champions League",
+          "title": "Bán kết CL: Real vs Bayern, đại chiến đáng chờ đợi",
+          "author": "Yamada Takumi",
+          "body": [
+            "Bốc thăm bán kết UEFA Champions League đã đưa Real Madrid và Bayern Munich tái ngộ. Hai CLB từng đối đầu 12 lần ở đấu trường châu Âu, lần nào cũng để lại ấn tượng mạnh.",
+            "Nhánh còn lại là Manchester City gặp PSG. Vé bán kết mùa này cháy hàng ngay khi mở bán, sự quan tâm với bóng đá châu Âu tăng vọt."
+          ]
+        },
+        "en": {
+          "category": "Champions League",
+          "title": "UCL Semis: Real Madrid vs Bayern Headlines the Draw",
+          "author": "Takumi Yamada",
+          "body": [
+            "The UEFA Champions League semifinal draw set up a marquee tie between Real Madrid and Bayern Munich. The clubs have met 12 times in European competition, with every encounter producing memorable drama.",
+            "The other half pits Manchester City against PSG. Tickets for the final four sold out instantly, with interest in European football surging."
+          ]
+        }
+      }
+    },
+    {
+      "id": "premier-title",
+      "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-22T15:10:00+09:00",
+      "i18n": {
+        "ja": {
+          "category": "Premier League",
+          "title": "プレミア優勝争い、最終節までもつれる稀有な展開へ",
+          "author": "佐藤 玲奈",
+          "body": [
+            "残り 2 節を迎え、プレミアリーグの首位 3 クラブが勝ち点 2 差以内にひしめく異例の展開となっている。アーセナル、リバプール、マンチェスター・シティのいずれが頂点に立つかは、最終節の直接対決にもつれ込む可能性が高い。",
+            "得失点差では現在シティが優位に立つが、リバプールは残り試合のホーム連戦で巻き返しを狙う。終盤戦の戦術トレンドは「3-2-5」化と、サイド SB の偽 SB 起用による中央密度の確保にある。"
+          ]
+        },
+        "vi": {
+          "category": "Premier League",
+          "title": "Cuộc đua vô địch Premier League có thể kéo đến vòng đấu cuối",
+          "author": "Sato Reina",
+          "body": [
+            "Còn 2 vòng, ba đội đầu bảng Premier League cách nhau chỉ 2 điểm — kịch bản hiếm gặp. Arsenal, Liverpool và Manchester City đều có thể lên ngôi, có thể quyết định ở vòng cuối với những trận đối đầu trực tiếp.",
+            "City hơn về hiệu số, nhưng Liverpool có lợi thế chuỗi trận sân nhà. Xu hướng chiến thuật cuối mùa là chuyển sang 3-2-5 và sử dụng hậu vệ biên 'inverted' để tăng mật độ ở trung lộ."
+          ]
+        },
+        "en": {
+          "category": "Premier League",
+          "title": "Premier League Title Race Likely to Go to the Final Day",
+          "author": "Reina Sato",
+          "body": [
+            "With two rounds to play, the top three Premier League clubs sit within two points of each other — a rare scenario. Arsenal, Liverpool, and Manchester City are all in contention, possibly decided by direct head-to-heads on the final day.",
+            "City lead on goal difference, but Liverpool's home schedule offers a chance to swing it. The late-season tactical trend is a shift toward 3-2-5 shapes with inverted full-backs boosting central density."
+          ]
+        }
+      }
+    }
+  ],
+
+  "latest": [
+    {
+      "id": "laliga-elclasico",
+      "image": "https://images.unsplash.com/photo-1518604666860-9ed391f76460?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-21T23:45:00+09:00",
+      "i18n": {
+        "ja": {
+          "category": "LaLiga",
+          "title": "エル・クラシコ、終了間際のドラマでバルセロナが逆転勝利",
+          "author": "山田 拓海",
+          "body": [
+            "後半アディショナルタイム、左サイドからのクロスをヤマルが頭で押し込み、バルセロナが 2-1 でエル・クラシコを制した。リーグ優勝争いに残ったライバルへの精神的ダメージは小さくない。",
+            "前半はレアルがコントロール。だがハーフタイムにフリック監督が中盤の配置を変え、CB ラインの押し上げを徹底した結果、後半は完全にゲームを支配した。"
+          ]
+        },
+        "vi": {
+          "category": "LaLiga",
+          "title": "El Clasico: Barcelona ngược dòng phút bù giờ",
+          "author": "Yamada Takumi",
+          "body": [
+            "Phút bù giờ hiệp 2, Yamal đánh đầu từ quả tạt cánh trái, Barca thắng 2-1. Đòn tâm lý không nhỏ với đối thủ trong cuộc đua vô địch.",
+            "Hiệp 1, Real kiểm soát thế trận. Nhưng HLV Flick đổi vị trí tuyến giữa và đẩy hàng thủ lên cao, Barca làm chủ hoàn toàn hiệp 2."
+          ]
+        },
+        "en": {
+          "category": "LaLiga",
+          "title": "El Clasico: Barcelona Win 2-1 with Late Drama",
+          "author": "Takumi Yamada",
+          "body": [
+            "In second-half stoppage time, Yamal headed in a left-wing cross to give Barcelona a 2-1 win. A significant psychological blow to a title rival.",
+            "Real controlled the first half, but Coach Flick reshuffled the midfield and pushed the back line higher at halftime, with Barcelona dominating the second half."
+          ]
+        }
+      }
+    },
+    {
+      "id": "seriea-derby",
+      "image": "https://images.unsplash.com/photo-1459865264687-595d652de67e?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-21T22:00:00+09:00",
+      "i18n": {
+        "ja": {
+          "category": "Serie A",
+          "title": "ミラノダービー、インテルが MF 新加入のゴールで制す",
+          "author": "Tran Minh Anh",
+          "body": [
+            "冬の移籍市場で加入した中盤の新戦力が決勝点を奪い、インテルが 1-0 でミラノダービーを制した。守備に重きを置きつつもセットプレーから流れを作る、現代的な堅守速攻が機能した試合だった。",
+            "ミランは支配率では上回ったが、ペナルティエリア内での質に欠けた。指揮官は会見で「決定機を作っただけでは勝てない」と苦言を呈した。"
+          ]
+        },
+        "vi": {
+          "category": "Serie A",
+          "title": "Derby Milan: Inter thắng nhờ tân binh tuyến giữa",
+          "author": "Trần Minh Anh",
+          "body": [
+            "Bản hợp đồng mùa đông ghi bàn quyết định, Inter thắng Milan 1-0. Lối chơi phản công hiện đại, tổ chức phòng ngự chặt và tạo đột biến từ tình huống cố định đã phát huy hiệu quả.",
+            "Milan kiểm soát bóng tốt hơn nhưng thiếu chất lượng trong vùng cấm. HLV thừa nhận: 'Tạo cơ hội thôi thì chưa đủ để thắng'."
+          ]
+        },
+        "en": {
+          "category": "Serie A",
+          "title": "Milan Derby: Inter Edge It with Midfield Newcomer's Goal",
+          "author": "Tran Minh Anh",
+          "body": [
+            "A winter signing in midfield scored the decisive goal as Inter won the Milan derby 1-0. A classic modern counter-attacking display, anchored by a tight defensive block and set-piece threat.",
+            "Milan dominated possession but lacked quality in the box. The manager admitted: 'Creating chances alone isn't enough to win.'"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bundesliga-bayern",
+      "image": "https://images.unsplash.com/photo-1486286701208-1d58e9338013?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-21T19:30:00+09:00",
+      "i18n": {
+        "ja": {
+          "category": "Bundesliga",
+          "title": "バイエルン、12 連覇に王手 残り 2 試合で勝ち点差 6 をキープ",
+          "author": "佐藤 玲奈",
+          "body": [
+            "バイエルン・ミュンヘンが残り 2 試合で 2 位に勝ち点 6 差をつけ、史上初の 12 連覇に王手をかけた。次節ホームで勝てば自力優勝が確定する。",
+            "今季はリーグ序盤に苦戦したものの、冬以降の戦術変更（ハイプレスのトリガー再定義）で安定感を取り戻した。"
+          ]
+        },
+        "vi": {
+          "category": "Bundesliga",
+          "title": "Bayern cận kề chức vô địch lần thứ 12 liên tiếp",
+          "author": "Sato Reina",
+          "body": [
+            "Bayern Munich hơn đội nhì bảng 6 điểm khi còn 2 vòng, sắp hoàn tất chức vô địch lần thứ 12 liên tiếp - kỷ lục lịch sử. Thắng ở vòng tới trên sân nhà là đăng quang.",
+            "Mùa này Bayern khởi đầu chật vật nhưng từ mùa đông đã ổn định trở lại nhờ điều chỉnh chiến thuật pressing."
+          ]
+        },
+        "en": {
+          "category": "Bundesliga",
+          "title": "Bayern One Win Away from a Record 12th Straight Title",
+          "author": "Reina Sato",
+          "body": [
+            "Bayern Munich lead the runners-up by six points with two games left, on the brink of a record 12th consecutive title. A home win next round would clinch it outright.",
+            "After a sluggish start, Bayern stabilized post-winter following adjustments to their high-press triggers."
+          ]
+        }
+      }
+    },
+    {
+      "id": "ligue1-psg",
+      "image": "https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-21T17:00:00+09:00",
+      "i18n": {
+        "ja": {
+          "category": "Ligue 1",
+          "title": "PSG、若手 FW のハットトリックで欧州大会切符を確定",
+          "author": "Tran Minh Anh",
+          "body": [
+            "アカデミー出身の 19 歳 FW が 3 ゴールを記録し、PSG は 4-1 で勝利。来季 UEFA Champions League のグループステージ出場を確定させた。",
+            "テクニカルディレクターはインタビューで「即戦力ではなく、3 年後を見据えた起用」と語り、若手中心の編成方針を継続する考えを示した。"
+          ]
+        },
+        "vi": {
+          "category": "Ligue 1",
+          "title": "PSG đoạt vé Champions League nhờ hat-trick của tiền đạo trẻ",
+          "author": "Trần Minh Anh",
+          "body": [
+            "Tiền đạo 19 tuổi từ học viện ghi 3 bàn, PSG thắng 4-1 và chính thức giành vé vòng bảng UEFA Champions League mùa sau.",
+            "Giám đốc kỹ thuật chia sẻ: 'Đây không phải lựa chọn ngắn hạn, mà là tầm nhìn 3 năm', khẳng định chính sách trẻ hóa sẽ được tiếp tục."
+          ]
+        },
+        "en": {
+          "category": "Ligue 1",
+          "title": "PSG Seal Champions League Spot with Young Striker's Hat-Trick",
+          "author": "Tran Minh Anh",
+          "body": [
+            "A 19-year-old academy striker scored three times as PSG won 4-1, sealing a place in next season's UEFA Champions League group stage.",
+            "The technical director told interviewers: 'This isn't a short-term move, but a three-year vision,' reinforcing the club's youth-led strategy."
+          ]
+        }
+      }
+    },
+    {
+      "id": "transfer-rumor",
+      "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-21T12:00:00+09:00",
+      "i18n": {
+        "ja": {
+          "category": "Transfer",
+          "title": "夏の移籍市場、注目の若手 10 名を編集部がピックアップ",
+          "author": "編集部",
+          "body": [
+            "夏の移籍市場開幕に先駆け、編集部が独自に 10 名の若手選手を選出した。各選手のプレーモデル・契約状況・移籍可能性をまとめた特集ページを近日公開予定。",
+            "今回の選定では、22 歳以下かつ直近シーズンで「90 分あたりの xG + xA が 0.6 以上」のフィールドプレイヤーを基準にしている。"
+          ]
+        },
+        "vi": {
+          "category": "Chuyển nhượng",
+          "title": "10 cầu thủ trẻ đáng chú ý hè 2026 do tòa soạn lựa chọn",
+          "author": "Tòa soạn",
+          "body": [
+            "Trước thềm thị trường mùa hè, tòa soạn chọn ra 10 cầu thủ trẻ đáng theo dõi. Trang chuyên đề về phong cách chơi, tình trạng hợp đồng và khả năng ra đi sẽ được đăng tải sắp tới.",
+            "Tiêu chí lựa chọn: cầu thủ thi đấu (không phải thủ môn) dưới 22 tuổi, có chỉ số xG + xA mỗi 90 phút từ 0.6 trở lên trong mùa giải gần nhất."
+          ]
+        },
+        "en": {
+          "category": "Transfer",
+          "title": "Editors Pick: 10 Young Players to Watch This Summer",
+          "author": "Editorial",
+          "body": [
+            "Ahead of the summer window, our editors have selected 10 young players to watch. A dedicated feature on their playing styles, contract status, and exit feasibility will be published shortly.",
+            "Selection criteria: outfield players aged 22 or under who recorded at least 0.6 xG + xA per 90 in the most recent season."
+          ]
+        }
+      }
+    },
+    {
+      "id": "tactics-analysis",
+      "image": "https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-20T22:15:00+09:00",
+      "i18n": {
+        "ja": {
+          "category": "Analysis",
+          "title": "可変システム再考 ― トップチームに広がる『3-2-5』化の流れ",
+          "author": "山田 拓海",
+          "body": [
+            "近年のトップクラブで採用が広がる「3-2-5」化の戦術背景を紐解く。守備時 4-2-3-1 から攻撃時にビルドアップ要員を 5 枚に増やす可変システムは、ペナルティエリア手前のスペース支配を狙うものだ。",
+            "本稿では、シティ・アーセナル・レバークーゼンの試合データを比較しつつ、共通する構造的特徴を 3 つの観点から分析する。"
+          ]
+        },
+        "vi": {
+          "category": "Phân tích",
+          "title": "Hệ thống biến hóa: làn sóng '3-2-5' lan rộng ở các đội top",
+          "author": "Yamada Takumi",
+          "body": [
+            "Bài viết phân tích nguyên nhân các CLB hàng đầu chuyển sang biến thể '3-2-5'. Khi phòng ngự là 4-2-3-1, lúc tấn công đẩy lên 5 cầu thủ tham gia phối hợp, mục tiêu là kiểm soát khoảng trống trước vòng cấm.",
+            "Tác giả so sánh số liệu của Man City, Arsenal và Leverkusen, chỉ ra 3 điểm cấu trúc chung của các hệ thống này."
+          ]
+        },
+        "en": {
+          "category": "Analysis",
+          "title": "Reframing Flexible Systems: The Spread of '3-2-5' Shapes",
+          "author": "Takumi Yamada",
+          "body": [
+            "We unpack the rise of '3-2-5' build-up structures across top clubs. The system shifts from a 4-2-3-1 defensive shape to five-man build-up in possession, aiming to dominate the space just outside the box.",
+            "Comparing match data from City, Arsenal, and Leverkusen, we highlight three structural traits these sides share."
+          ]
+        }
+      }
+    }
+  ],
+
+  "popular": [
+    {
+      "id": "p1",
+      "i18n": {
+        "ja": "World Cup 2026 出場国 全 48 チーム一覧と組み合わせ予想",
+        "vi": "48 đội dự World Cup 2026 và dự đoán bốc thăm",
+        "en": "All 48 World Cup 2026 Teams and Group-Stage Predictions"
+      }
+    },
+    {
+      "id": "p2",
+      "i18n": {
+        "ja": "三笘 薫、欧州での評価をデータで再検証",
+        "vi": "Mitoma Kaoru: đánh giá lại bằng dữ liệu tại châu Âu",
+        "en": "Kaoru Mitoma: Reassessing His European Standing with Data"
+      }
+    },
+    {
+      "id": "p3",
+      "i18n": {
+        "ja": "ベラドンナ・スタジアム改修プラン、座席数は 8 万に",
+        "vi": "Kế hoạch nâng cấp Belladonna Stadium: 80.000 chỗ ngồi",
+        "en": "Belladonna Stadium Renovation: 80,000 Seats Planned"
+      }
+    },
+    {
+      "id": "p4",
+      "i18n": {
+        "ja": "Saudi Pro League、若手育成リーグ新設へ",
+        "vi": "Saudi Pro League sắp lập giải đào tạo trẻ mới",
+        "en": "Saudi Pro League to Launch New Youth Development League"
+      }
+    },
+    {
+      "id": "p5",
+      "i18n": {
+        "ja": "VAR 運用ガイド改定 ― 2026 シーズンの主な変更点",
+        "vi": "Cập nhật hướng dẫn VAR: thay đổi chính cho mùa 2026",
+        "en": "VAR Guidelines Updated: Key Changes for the 2026 Season"
+      }
+    }
+  ],
+
+  "highlights": [
+    {
+      "id": "h-elclasico",
+      "youtubeId": "jNQXAC9IVRw",
+      "thumbnail": "https://images.unsplash.com/photo-1518604666860-9ed391f76460?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-22T01:00:00+09:00",
+      "duration": "8:42",
+      "isLive": false,
+      "i18n": {
+        "ja": { "title": "【ハイライト】レアル 1-2 バルセロナ｜エル・クラシコ 全得点", "match": "LaLiga 第33節" },
+        "vi": { "title": "[Highlight] Real 1-2 Barcelona | Toàn bộ bàn thắng El Clasico", "match": "LaLiga vòng 33" },
+        "en": { "title": "[Highlights] Real 1-2 Barcelona | Every Goal from El Clasico", "match": "LaLiga MD33" }
+      }
+    },
+    {
+      "id": "h-milanderby",
+      "youtubeId": "M7lc1UVf-VE",
+      "thumbnail": "https://images.unsplash.com/photo-1459865264687-595d652de67e?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-22T05:30:00+09:00",
+      "duration": "6:15",
+      "isLive": false,
+      "i18n": {
+        "ja": { "title": "【ハイライト】インテル 1-0 ミラン｜ミラノダービー", "match": "Serie A 第33節" },
+        "vi": { "title": "[Highlight] Inter 1-0 Milan | Derby Milan", "match": "Serie A vòng 33" },
+        "en": { "title": "[Highlights] Inter 1-0 Milan | Milan Derby", "match": "Serie A MD33" }
+      }
+    },
+    {
+      "id": "h-bayern",
+      "youtubeId": "9bZkp7q19f0",
+      "thumbnail": "https://images.unsplash.com/photo-1486286701208-1d58e9338013?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-22T03:00:00+09:00",
+      "duration": "7:22",
+      "isLive": false,
+      "i18n": {
+        "ja": { "title": "【ハイライト】バイエルン 3-1 シュトゥットガルト｜12 連覇に王手", "match": "Bundesliga 第32節" },
+        "vi": { "title": "[Highlight] Bayern 3-1 Stuttgart | Cận kề chức vô địch", "match": "Bundesliga vòng 32" },
+        "en": { "title": "[Highlights] Bayern 3-1 Stuttgart | One Step from a 12th Title", "match": "Bundesliga MD32" }
+      }
+    },
+    {
+      "id": "h-psg",
+      "youtubeId": "ZbZSe6N_BXs",
+      "thumbnail": "https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-22T00:30:00+09:00",
+      "duration": "5:48",
+      "isLive": false,
+      "i18n": {
+        "ja": { "title": "【ハイライト】PSG 4-1 リール｜19 歳 FW ハットトリック", "match": "Ligue 1 第31節" },
+        "vi": { "title": "[Highlight] PSG 4-1 Lille | Hat-trick của tiền đạo 19 tuổi", "match": "Ligue 1 vòng 31" },
+        "en": { "title": "[Highlights] PSG 4-1 Lille | 19yo Striker Hat-Trick", "match": "Ligue 1 MD31" }
+      }
+    },
+    {
+      "id": "h-japan",
+      "youtubeId": "kJQP7kiw5Fk",
+      "thumbnail": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-22T22:30:00+09:00",
+      "duration": "9:10",
+      "isLive": true,
+      "i18n": {
+        "ja": { "title": "【ハイライト】日本 2-0 オーストラリア｜WC 2026 予選首位通過", "match": "アジア最終予選 最終節" },
+        "vi": { "title": "[Highlight] Nhật Bản 2-0 Úc | Dẫn đầu vòng loại WC 2026", "match": "Vòng loại châu Á - Lượt cuối" },
+        "en": { "title": "[Highlights] Japan 2-0 Australia | Tops Asian Qualifying", "match": "Asian Final Qualifying" }
+      }
+    },
+    {
+      "id": "h-saves",
+      "youtubeId": "RBumgq5yVrA",
+      "thumbnail": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-20T18:00:00+09:00",
+      "duration": "4:55",
+      "isLive": false,
+      "i18n": {
+        "ja": { "title": "【週間】4月3週 セーブ集 TOP10", "match": "Weekly Best Saves" },
+        "vi": { "title": "[Tuần] Top 10 pha cứu thua tuần 3 tháng 4", "match": "Weekly Best Saves" },
+        "en": { "title": "[Weekly] Top 10 Saves of Week 3 April", "match": "Weekly Best Saves" }
+      }
+    },
+    {
+      "id": "h-skills",
+      "youtubeId": "OPf0YbXqDm0",
+      "thumbnail": "https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-18T12:00:00+09:00",
+      "duration": "6:40",
+      "isLive": false,
+      "i18n": {
+        "ja": { "title": "【スキル】今季 観客を沸かせたスキル集", "match": "Season Best Skills" },
+        "vi": { "title": "[Kỹ thuật] Tổng hợp pha bóng đỉnh cao mùa này", "match": "Season Best Skills" },
+        "en": { "title": "[Skills] Crowd-Roaring Skill Compilation This Season", "match": "Season Best Skills" }
+      }
+    },
+    {
+      "id": "h-wcpromo",
+      "youtubeId": "dQw4w9WgXcQ",
+      "thumbnail": "https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=900&q=70",
+      "publishedAt": "2026-04-15T09:00:00+09:00",
+      "duration": "3:24",
+      "isLive": false,
+      "i18n": {
+        "ja": { "title": "【特集】World Cup 2026 開幕まで残り 50 日 ティザー", "match": "World Cup 2026" },
+        "vi": { "title": "[Đặc biệt] Còn 50 ngày tới World Cup 2026 - Teaser", "match": "World Cup 2026" },
+        "en": { "title": "[Feature] 50 Days to World Cup 2026 - Teaser", "match": "World Cup 2026" }
+      }
+    }
+  ],
+
+  "authors": [
+    {
+      "id": "a1",
+      "avatar": "https://i.pravatar.cc/120?img=12",
+      "i18n": {
+        "ja": { "name": "山田 拓海", "role": "編集長 / 戦術アナリスト" },
+        "vi": { "name": "Yamada Takumi", "role": "Tổng biên tập / Phân tích chiến thuật" },
+        "en": { "name": "Takumi Yamada", "role": "Editor-in-Chief / Tactics Analyst" }
+      }
+    },
+    {
+      "id": "a2",
+      "avatar": "https://i.pravatar.cc/120?img=47",
+      "i18n": {
+        "ja": { "name": "Tran Minh Anh", "role": "ベトナム特派員" },
+        "vi": { "name": "Trần Minh Anh", "role": "Phóng viên Việt Nam" },
+        "en": { "name": "Tran Minh Anh", "role": "Vietnam Correspondent" }
+      }
+    },
+    {
+      "id": "a3",
+      "avatar": "https://i.pravatar.cc/120?img=32",
+      "i18n": {
+        "ja": { "name": "佐藤 玲奈", "role": "データジャーナリスト" },
+        "vi": { "name": "Sato Reina", "role": "Nhà báo dữ liệu" },
+        "en": { "name": "Reina Sato", "role": "Data Journalist" }
+      }
+    }
+  ]
+}

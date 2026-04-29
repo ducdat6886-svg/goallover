@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# エディタ・OS の一時ファイル
+*~
+*.swp
+*.swo
+Thumbs.db
+
+# Claude Code のローカル個人設定（共有しない）
+.claude/settings.local.json
+
+# 依存関係（将来 Node を導入した場合）
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ログ
+*.log
