@@ -2,7 +2,17 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "Python http.server",
+      "name": "GoalLover AI server (Claude)",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["server.py"],
+      "port": 8765,
+      "env": {
+        "PORT": "8765",
+        "ANTHROPIC_MODEL": "claude-opus-4-7"
+      }
+    },
+    {
+      "name": "Python http.server (静的のみ・AI無効)",
       "runtimeExecutable": "python3",
       "runtimeArgs": ["-m", "http.server", "8765"],
       "port": 8765
@@ -12,6 +22,21 @@
       "runtimeExecutable": "npx",
       "runtimeArgs": ["--yes", "http-server", ".", "-p", "3000", "-c-1"],
       "port": 3000
+    },
+    {
+      "name": "VietKids Astro dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/mac/Desktop/vieytkids japan",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "4321",
+        "--host"
+      ],
+      "port": 4321
     }
   ]
 }

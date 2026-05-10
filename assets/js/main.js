@@ -748,6 +748,37 @@
     return r.default;
   };
 
+  // チャット会話履歴（API へ送る）。greeting は履歴に含めない
+  const chatState = {
+    history: [],   // [{role: "user"|"assistant", content: string}, ...]
+    pending: false,
+  };
+
+  // バックエンド (/api/chat) に問い合わせ。失敗したらルールベースにフォールバック
+  const requestAIReply = async (userText) => {
+    try {
+      const res = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          message: userText,
+          history: chatState.history,
+          lang: currentLang,
+        }),
+      });
+      if (!res.ok) {
+        let detail = "";
+        try { detail = (await res.json())?.error || ""; } catch (_) {}
+        throw new Error(`HTTP ${res.status}${detail ? `: ${detail}` : ""}`);
+      }
+      const data = await res.json();
+      return { reply: data.reply || "", source: "ai", usage: data.usage };
+    } catch (err) {
+      console.warn("AI 応答取得失敗、ルールベースに切替:", err);
+      return { reply: generateReply(userText), source: "fallback", error: err };
+    }
+  };
+
   const initChatbot = () => {
     const fab = document.querySelector("[data-chat-fab]");
     const win = document.querySelector("[data-chat-window]");
@@ -755,20 +786,51 @@
     const body = document.querySelector("[data-chat-body]");
     const form = document.querySelector("[data-chat-form]");
     const input = document.querySelector("[data-chat-input]");
+    const submitBtn = form?.querySelector("button[type='submit']");
     const suggest = document.querySelector("[data-chat-suggest]");
     if (!fab || !win || !body || !form || !input) return;
 
-    const append = (text, who = "bot") => {
-      const msg = create("div", { class: `chat-msg ${who}` }, [text]);
+    const append = (text, who = "bot", { extraClass = "" } = {}) => {
+      const msg = create("div", { class: `chat-msg ${who}${extraClass ? " " + extraClass : ""}` }, [text]);
       body.appendChild(msg);
       body.scrollTop = body.scrollHeight;
+      return msg;
     };
 
-    const sendMessage = (text) => {
+    const setPending = (flag) => {
+      chatState.pending = flag;
+      input.disabled = flag;
+      if (submitBtn) submitBtn.disabled = flag;
+      suggest?.querySelectorAll("button").forEach((b) => { b.disabled = flag; });
+    };
+
+    const sendMessage = async (text) => {
       const trimmed = (text || "").trim();
-      if (!trimmed) return;
+      if (!trimmed || chatState.pending) return;
+
       append(trimmed, "user");
-      setTimeout(() => append(generateReply(trimmed), "bot"), 380);
+      chatState.history.push({ role: "user", content: trimmed });
+      setPending(true);
+
+      // タイピング表示
+      const typingLabel = uiStrings["chat.thinking"] || "Thinking…";
+      const typingEl = append(typingLabel, "bot", { extraClass: "is-typing" });
+
+      const { reply, source } = await requestAIReply(trimmed);
+      typingEl.remove();
+
+      if (!reply) {
+        append(uiStrings["chat.errorOffline"] || "(error)", "bot", { extraClass: "is-error" });
+      } else {
+        append(reply, "bot");
+        if (source === "fallback") {
+          append(uiStrings["chat.errorOffline"] || "", "bot", { extraClass: "is-note" });
+        }
+        chatState.history.push({ role: "assistant", content: reply });
+      }
+
+      setPending(false);
+      input.focus();
     };
 
     fab.addEventListener("click", () => {
@@ -782,8 +844,9 @@
 
     form.addEventListener("submit", (e) => {
       e.preventDefault();
-      sendMessage(input.value);
+      const text = input.value;
       input.value = "";
+      sendMessage(text);
     });
 
     suggest?.addEventListener("click", (e) => {

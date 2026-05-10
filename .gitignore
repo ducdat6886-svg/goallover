@@ -12,6 +12,17 @@ Thumbs.db
 # Claude Code のローカル個人設定（共有しない）
 .claude/settings.local.json
 
+# API キー等の秘密情報
+.env
+.env.local
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
 # 依存関係（将来 Node を導入した場合）
 node_modules/
 npm-debug.log*
